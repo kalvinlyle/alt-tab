@@ -104,6 +104,10 @@ struct AboutView: View {
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
 
+            Text("Made using Gemini 4 Neon · MIT License")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+
             VStack(alignment: .leading, spacing: 6) {
                 featureRow("⌘Tab & ⌥Tab fast app & window switching")
                 featureRow("5 independent customizable shortcut profiles")

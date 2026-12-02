@@ -1,5 +1,7 @@
 # MacAltTab
 
+> **Made using Gemini 4 Neon** · Open Source ([MIT License](LICENSE))
+
 A native macOS window & app switcher built in Swift with **Command+Tab** (`⌘⇥`) and **Option+Tab** (`⌥⇥`) switching and all features unlocked (no trial, no paywall).
 
 ## Features
@@ -36,3 +38,6 @@ On first launch, grant:
 ```bash
 swift test --enable-swift-testing --disable-xctest
 ```
+
+## License
+Licensed under the [MIT License](LICENSE). Made using Gemini 4 Neon.
