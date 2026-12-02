@@ -3,7 +3,7 @@ import ApplicationServices
 import CoreGraphics
 import Darwin
 import UniformTypeIdentifiers
-import AltTabCore
+import MacAltTabCore
 
 public struct LiveWindowItem: Identifiable {
     public let metadata: WindowMetadata

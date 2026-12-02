@@ -1,6 +1,6 @@
 import AppKit
 import SwiftUI
-import AltTabCore
+import MacAltTabCore
 
 struct VisualEffectBackdrop: NSViewRepresentable {
     var material: NSVisualEffectView.Material = .hudWindow
@@ -124,7 +124,7 @@ struct SwitcherRootView: View {
                 Spacer()
             }
 
-            // Style quick-switcher (Thumbnails / App Icons / Titles — all unlocked!)
+            // Style quick-switcher (Thumbnails / App Icons / Titles)
             HStack(spacing: 2) {
                 styleButton(.thumbnails, icon: "square.grid.2x2", help: "Thumbnails (1)")
                 styleButton(.appIcons, icon: "app.dashed", help: "App Icons (2)")
@@ -153,7 +153,7 @@ struct SwitcherRootView: View {
         .help(help)
     }
 
-    // MARK: - Style 1: Thumbnails (with Pro Auto-Size)
+    // MARK: - Style 1: Thumbnails (with Auto-Size)
 
     private var thumbnailsContent: some View {
         let maxW = controller.screenBounds.width * CGFloat(appearance.maxScreenWidthFraction) - 36
@@ -282,7 +282,7 @@ struct SwitcherRootView: View {
         }
     }
 
-    // MARK: - Style 3: Titles List (Pro Unlocked!)
+    // MARK: - Style 3: Titles List
 
     private var titlesContent: some View {
         let selectedItem = controller.displayedWindows.indices.contains(controller.selectedIndex)

@@ -1,6 +1,6 @@
 import AppKit
 import SwiftUI
-import AltTabCore
+import MacAltTabCore
 
 struct PermissionsContentView: View {
     @ObservedObject var permissions: PermissionsManager
@@ -100,7 +100,7 @@ struct AboutView: View {
             Text("MacAltTab")
                 .font(.title.bold())
 
-            Text("Version 1.0.0 — All Features Unlocked")
+            Text("Version 1.0.0")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
 
@@ -114,7 +114,7 @@ struct AboutView: View {
                 featureRow("Live fuzzy search across apps and window titles")
                 featureRow("Thumbnails (with Auto-Size), App Icons & Titles styles")
                 featureRow("Quick window actions: Close, Minimize, Hide, Quit")
-                featureRow("Zero trial limits, zero subscriptions, 100% local")
+                featureRow("Free, open source, and 100% local")
             }
             .padding(12)
             .background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 10, style: .continuous))

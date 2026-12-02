@@ -1,9 +1,9 @@
 import Foundation
 import Testing
-@testable import AltTabCore
+@testable import MacAltTabCore
 
-@Suite("AltTabCore")
-struct AltTabCoreTests {
+@Suite("MacAltTabCore")
+struct MacAltTabCoreTests {
 
     @Test("FuzzySearch ranks exact > prefix > substring > fuzzy > none")
     func fuzzySearchRankingOrder() {
@@ -31,7 +31,7 @@ struct AltTabCoreTests {
             ownerPID: 100,
             appName: "Visual Studio Code",
             bundleIdentifier: "com.microsoft.VSCode",
-            title: "SwitcherView.swift — alt-tab",
+            title: "SwitcherView.swift — MacAltTab",
             bounds: CGRect(x: 0, y: 0, width: 1200, height: 800),
             screenID: 1
         )

@@ -1,7 +1,7 @@
 import AppKit
 import ApplicationServices
 import CoreGraphics
-import AltTabCore
+import MacAltTabCore
 
 @MainActor
 public final class PermissionsManager: ObservableObject {

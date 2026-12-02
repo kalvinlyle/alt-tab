@@ -1,7 +1,7 @@
 import AppKit
 import ServiceManagement
 import SwiftUI
-import AltTabCore
+import MacAltTabCore
 
 struct SettingsView: View {
     @ObservedObject var settingsStore: SettingsStore
@@ -143,7 +143,7 @@ private struct GeneralSettingsTab: View {
     }
 }
 
-// MARK: - Controls (Multiple Shortcuts — All Unlocked!)
+// MARK: - Controls (Multiple Shortcuts)
 
 private struct ControlsSettingsTab: View {
     @ObservedObject var settingsStore: SettingsStore
@@ -155,7 +155,7 @@ private struct ControlsSettingsTab: View {
 
     var body: some View {
         HStack(spacing: 14) {
-            // Left sidebar: all 5 unlocked shortcuts
+            // Left sidebar: shortcut profiles
             List(selection: $selectedProfileID) {
                 ForEach(settingsStore.settings.shortcuts) { profile in
                     HStack {
@@ -308,7 +308,7 @@ private struct ShortcutRecorderButton: View {
     }
 }
 
-// MARK: - Appearance Tab (All Styles & Auto-Size Unlocked!)
+// MARK: - Appearance Tab
 
 private struct AppearanceSettingsTab: View {
     @ObservedObject var settingsStore: SettingsStore

@@ -1,6 +1,6 @@
 import AppKit
 import CoreGraphics
-import AltTabCore
+import MacAltTabCore
 
 @MainActor
 public protocol ShortcutManagerDelegate: AnyObject {
@@ -204,7 +204,7 @@ public final class ShortcutManager {
                 return nil
             }
 
-            // Quick window actions while switcher is open (mirrors AltTab & macOS ⌘Tab)
+            // Quick window actions while switcher is open
             if keyCode == KeyCode.keyW {
                 delegate.shortcutManagerDidPerformAction(self, action: .closeWindow)
                 return nil
@@ -233,7 +233,7 @@ public final class ShortcutManager {
             return Unmanaged.passUnretained(event)
         }
 
-        // Match against all enabled shortcut profiles (all 5 unlocked!)
+        // Match against all enabled shortcut profiles
         for profile in settings.shortcuts where profile.isEnabled {
             if keyCode == profile.combo.keyCode &&
                 profile.combo.holdModifiers.matchesTrigger(in: flags, allowExtraShift: true) {

@@ -1,5 +1,5 @@
 import AppKit
-import AltTabCore
+import MacAltTabCore
 
 @MainActor
 public final class SwitcherPanel: NSPanel {

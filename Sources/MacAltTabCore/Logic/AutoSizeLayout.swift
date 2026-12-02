@@ -32,7 +32,7 @@ public struct AutoSizeGridResult: Equatable, Sendable {
     }
 }
 
-/// Pro Auto-Sized Thumbnail layout engine.
+/// Auto-sized thumbnail layout engine.
 /// Packs window thumbnails proportionally to their real aspect ratios into balanced rows
 /// that automatically scale to fit cleanly inside the target screen bounds.
 public enum AutoSizeLayout {

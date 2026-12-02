@@ -7,17 +7,17 @@ let package = Package(
         .macOS(.v14)
     ],
     products: [
-        .library(name: "AltTabCore", targets: ["AltTabCore"]),
+        .library(name: "MacAltTabCore", targets: ["MacAltTabCore"]),
         .executable(name: "MacAltTab", targets: ["MacAltTab"])
     ],
     targets: [
         .target(
-            name: "AltTabCore",
-            path: "Sources/AltTabCore"
+            name: "MacAltTabCore",
+            path: "Sources/MacAltTabCore"
         ),
         .executableTarget(
             name: "MacAltTab",
-            dependencies: ["AltTabCore"],
+            dependencies: ["MacAltTabCore"],
             path: "Sources/MacAltTab",
             linkerSettings: [
                 .linkedFramework("AppKit"),
@@ -30,9 +30,9 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "AltTabCoreTests",
-            dependencies: ["AltTabCore"],
-            path: "Tests/AltTabCoreTests"
+            name: "MacAltTabCoreTests",
+            dependencies: ["MacAltTabCore"],
+            path: "Tests/MacAltTabCoreTests"
         )
     ]
 )

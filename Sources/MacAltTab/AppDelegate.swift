@@ -1,6 +1,6 @@
 import AppKit
 import SwiftUI
-import AltTabCore
+import MacAltTabCore
 
 @MainActor
 public final class AppDelegate: NSObject, NSApplicationDelegate {

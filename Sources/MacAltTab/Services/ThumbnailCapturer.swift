@@ -1,7 +1,7 @@
 import AppKit
 import CoreGraphics
 import ScreenCaptureKit
-import AltTabCore
+import MacAltTabCore
 
 @MainActor
 public final class ThumbnailCapturer {
